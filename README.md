@@ -78,6 +78,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 23. [Evidence Quality and Source Reliability](https://github.com/whoistysean/evidence-quality-and-source-reliability)
 
+24. [Research Methodology and Study Design Evaluation](https://github.com/whoistysean/research-methodology-and-study-design-evaluation)
+
     
 Career Goal
 
