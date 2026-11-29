@@ -80,6 +80,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 24. [Research Methodology and Study Design Evaluation](https://github.com/whoistysean/research-methodology-and-study-design-evaluation)
 
+25. [Statistical Results and Research Findings Evaluation](https://github.com/whoistysean/statistical-results-and-research-findings-evaluation)
+
     
 Career Goal
 
