@@ -76,6 +76,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 22. [Advanced AI Evaluation Rubrics and Scoring Consistency](https://github.com/whoistysean/advanced-ai-evaluation-rubrics-and-scoring-consistency)
 
+23. [Evidence Quality and Source Reliability](https://github.com/whoistysean/evidence-quality-and-source-reliability)
+
     
 Career Goal
 
