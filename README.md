@@ -82,6 +82,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 25. [Statistical Results and Research Findings Evaluation](https://github.com/whoistysean/statistical-results-and-research-findings-evaluation)
 
+26. [Data Quality and Statistical Reliability Evaluation](https://github.com/whoistysean/data-quality-and-statistical-reliability-evaluation)
+
     
 Career Goal
 
