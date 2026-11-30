@@ -92,6 +92,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 30. [Scientific Consensus and Expert Disagreement Evaluation](https://github.com/whoistysean/scientific-consensus-and-expert-disagreement-evaluation)
 
+31. [Scientific Source Credibility and Research Authority Evaluation](https://github.com/whoistysean/scientific-source-credibility-and-research-authority-evaluation)
+
     
 Career Goal
 
