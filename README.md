@@ -88,6 +88,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 28. [Research Validity and Generalizability Evaluation](https://github.com/whoistysean/research-validity-and-generalizability-evaluation)
 
+29. [Conflicting Research Findings and Evidence Evaluation](https://github.com/whoistysean/conflicting-research-findings-and-evidence-evaluation)
+
     
 Career Goal
 
