@@ -1,17 +1,21 @@
-Hi, I’m an Aspiring AI Evaluator 👋
+Hi, I'm an AI Training & Evaluation Practitioner 👋
 
-I’m building practical skills in AI training, response evaluation, data annotation, prompt engineering, and fact-checking.
+I have developed practical skills in AI training, AI response evaluation, data annotation, prompt engineering, fact-checking, and quality assurance through structured training and independent portfolio work.
 
-I enjoy learning how AI systems work and evaluating their responses for accuracy, clarity, relevance, and helpfulness.
+I evaluate AI-generated responses for factual accuracy, instruction-following, relevance, completeness, clarity, and helpfulness. I also apply structured evaluation rubrics, evidence-based research, and critical thinking to assess AI-generated content.
 
-My Skills
+Practical Skills.
 
-* AI Response Evaluation
-* Comparative AI Evaluation
-* Fact-Checking and Research
-* Prompt Engineering
-* Data Annotation (Currently Learning)
-* Critical Thinking
+- AI Response Evaluation and Ranking
+- Data Annotation and Classification
+- Fact-Checking and Evidence-Based Research
+- Prompt Engineering
+- AI Hallucination Detection
+- Instruction-Following Evaluation
+- Evaluation Rubrics and Scoring
+- Quality Assurance and Annotator Consistency
+- Research Methodology and Source Evaluation
+- Critical Thinking and Analytical Reasoning
 
 My Portfolio Projects
 
@@ -103,17 +107,16 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
     
 Career Goal
 
-I’m continuously developing my skills and building practical projects to pursue remote opportunities in AI training, data annotation, and AI evaluation.
+I'm interested in remote opportunities where I can apply my practical skills in AI training, response evaluation, data annotation, and quality assurance while contributing to the evaluation and improvement of AI systems.
 
-Currently Learning
+Professional Development & Continuous Learning📚
 
-* AI fundamentals
-* Data annotation guidelines
-* Prompt engineering
-* AI fact-checking
-* Spreadsheet skills
+- Advancing AI Training and Evaluation Techniques
+- Improving Evaluation Consistency and Quality Assurance
+- Developing Research and Evidence Assessment Skills
+- Exploring Emerging AI Evaluation Practices
 
-Open to learning opportunities and entry-level remote AI projects.
+Open to remote opportunities in AI training, AI evaluation, data annotation, and related quality assurance tasks.
 
 <!--
 **whoistysean/whoistysean** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
