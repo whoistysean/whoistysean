@@ -96,6 +96,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 32. [Research Bias and Objectivity Evaluation](https://github.com/whoistysean/research-bias-and-objectivity-evaluation)
 
+33. [Research Transparency and Reproducibility Evaluation](https://github.com/whoistysean/research-transparency-and-reproducibility-evaluation)
+
     
 Career Goal
 
