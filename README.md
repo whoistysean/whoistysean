@@ -90,6 +90,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 29. [Conflicting Research Findings and Evidence Evaluation](https://github.com/whoistysean/conflicting-research-findings-and-evidence-evaluation)
 
+30. [Scientific Consensus and Expert Disagreement Evaluation](https://github.com/whoistysean/scientific-consensus-and-expert-disagreement-evaluation)
+
     
 Career Goal
 
