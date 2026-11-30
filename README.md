@@ -86,6 +86,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 27. [Sampling Bias and Research Representativeness Evaluation](https://github.com/whoistysean/sampling-bias-and-research-representativeness-evaluation)
 
+28. [Research Validity and Generalizability Evaluation](https://github.com/whoistysean/research-validity-and-generalizability-evaluation)
+
     
 Career Goal
 
