@@ -94,6 +94,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 31. [Scientific Source Credibility and Research Authority Evaluation](https://github.com/whoistysean/scientific-source-credibility-and-research-authority-evaluation)
 
+32. [Research Bias and Objectivity Evaluation](https://github.com/whoistysean/research-bias-and-objectivity-evaluation)
+
     
 Career Goal
 
