@@ -104,6 +104,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 34. [Research Limitations and Conclusion Evaluation](https://github.com/whoistysean/research-limitations-and-conclusion-evaluation)
 
+35. [Statistical Claims and Numerical Misrepresentation Evaluation](https://github.com/whoistysean/statistical-claims-and-numerical-misrepresentation-evaluation)
+
     
 Career Goal
 
