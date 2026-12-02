@@ -106,6 +106,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 35. [Statistical Claims and Numerical Misrepresentation Evaluation](https://github.com/whoistysean/statistical-claims-and-numerical-misrepresentation-evaluation)
 
+36. [Misleading Data Visualization Evaluation](https://github.com/whoistysean/misleading-data-visualization-evaluation)
+
     
 Career Goal
 
