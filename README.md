@@ -112,6 +112,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 38. [Research Evidence and Conclusion Strength Evaluation](https://github.com/whoistysean/research-evidence-and-conclusion-strength-evaluation)
 
+39. [Scientific Uncertainty and Confidence Evaluation](https://github.com/whoistysean/scientific-uncertainty-and-confidence-evaluation)
+
     
 Career Goal
 
