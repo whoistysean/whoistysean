@@ -110,6 +110,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 37. [Data Interpretation and Misleading Conclusions Evaluation](https://github.com/whoistysean/data-interpretation-and-misleading-conclusions-evaluation)
 
+38. [Research Evidence and Conclusion Strength Evaluation](https://github.com/whoistysean/research-evidence-and-conclusion-strength-evaluation)
+
     
 Career Goal
 
