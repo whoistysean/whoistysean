@@ -108,6 +108,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 36. [Misleading Data Visualization Evaluation](https://github.com/whoistysean/misleading-data-visualization-evaluation)
 
+37. [Data Interpretation and Misleading Conclusions Evaluation](https://github.com/whoistysean/data-interpretation-and-misleading-conclusions-evaluation)
+
     
 Career Goal
 
