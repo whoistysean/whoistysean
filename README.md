@@ -116,6 +116,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 40. [Scientific Evidence and Research Reliability Evaluation](https://github.com/whoistysean/scientific-evidence-and-research-reliability-evaluation)
 
+41. [Research Methodology and Study Design Quality Evaluation](https://github.com/whoistysean/research-methodology-and-study-design-quality-evaluation)
+
     
 Career Goal
 
