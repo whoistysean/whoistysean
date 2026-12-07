@@ -114,6 +114,8 @@ Practised ranking AI responses, identifying factual errors, and evaluating respo
 
 39. [Scientific Uncertainty and Confidence Evaluation](https://github.com/whoistysean/scientific-uncertainty-and-confidence-evaluation)
 
+40. [Scientific Evidence and Research Reliability Evaluation](https://github.com/whoistysean/scientific-evidence-and-research-reliability-evaluation)
+
     
 Career Goal
 
